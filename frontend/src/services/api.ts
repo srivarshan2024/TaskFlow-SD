@@ -1,7 +1,8 @@
 import axios from 'axios';
 import { ApiResponse, Task, ActivityLog, DashboardMetrics, Priority, Status } from '../types';
 
-const API_BASE_URL = 'http://localhost:5001/api';
+const API_BASE_URL =
+  'https://taskflow-backend-8lh7.onrender.com/api';
 
 const client = axios.create({
   baseURL: API_BASE_URL,
