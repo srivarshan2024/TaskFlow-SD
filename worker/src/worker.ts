@@ -7,10 +7,11 @@ dotenv.config();
 const prisma = new PrismaClient();
 
 const redisConnection = {
-  host: process.env.REDIS_HOST || 'localhost',
+  host: process.env.REDIS_HOST,
   port: Number(process.env.REDIS_PORT) || 6379,
+  password: process.env.REDIS_PASSWORD,
+  tls: {},
 };
-
 export interface TaskEventPayload {
   eventType: string;
   taskId: string;
